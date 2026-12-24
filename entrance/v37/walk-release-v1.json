@@ -1,0 +1,100 @@
+{
+  "release": "v37-walk-v1",
+  "overview": {
+    "file": "overview.native-light.compressed.glb",
+    "sha256": "9c694a7b4c889b3163c0ea17cc6646a3660d86c5bc0649a717d869f49cf1b389",
+    "bytes": 27506772
+  },
+  "mobileOverview": {
+    "file": "mobile-overview.native-light.compressed.glb",
+    "sha256": "083d105fdf3afd60d58b1c1c77dbfa2a5c9755bfb14c5fcd0503096bd18594a1",
+    "bytes": 16515848
+  },
+  "near": {
+    "file": "near-detail.native-light.compressed.glb",
+    "sha256": "c16401bfdeb907427f267cf31872ae5ed9df1874aba98ec49be3b23208c11fb5",
+    "bytes": 16384324
+  },
+  "walkBounds": {
+    "minX": -4,
+    "maxX": 4,
+    "minZ": 8,
+    "maxZ": 25,
+    "yawDegrees": 50,
+    "pitchDegrees": 12,
+    "obstacles": [
+      {
+        "kind": "rect",
+        "minX": 2.4,
+        "maxX": 4.6,
+        "minZ": 17.6,
+        "maxZ": 20.4,
+        "padded": true
+      },
+      {
+        "kind": "rect",
+        "minX": -4.6,
+        "maxX": -2.6,
+        "minZ": 7.4,
+        "maxZ": 9.6,
+        "padded": true
+      },
+      {
+        "kind": "rect",
+        "minX": -4.6,
+        "maxX": -3.0,
+        "minZ": 17.6,
+        "maxZ": 19.8,
+        "padded": true
+      },
+      {
+        "kind": "rect",
+        "minX": 3.2,
+        "maxX": 4.6,
+        "minZ": 10.8,
+        "maxZ": 13.2,
+        "padded": true
+      }
+    ],
+    "close": {
+      "minX": -0.8,
+      "maxX": 0.8,
+      "minZ": 3.2,
+      "maxZ": 8,
+      "yawDegrees": 10,
+      "pitchMinDegrees": 0,
+      "pitchMaxDegrees": 6
+    }
+  },
+  "walkGeneral": {
+    "file": "walk-detail.native-light.compressed.glb",
+    "bytes": 26706792,
+    "sha256": "63d9fcebd4e851d775f540ce5fe5b8b3b385145edcfc4ab17591a3e28198826f"
+  },
+  "walkMobile": {
+    "file": "walk-mobile-detail.native-light.compressed.glb",
+    "bytes": 33005220,
+    "sha256": "c865b8bc7666b00b0f84f4a179964a95d6cff8a910125a459f1d2a25107f2604"
+  },
+  "coverage": {
+    "nativeSourceSHA256": "1f3472541e6d1571f8ac2508f1434f32d58393df62229ca7db10b0e7ea048f4e",
+    "trainingViews": 228,
+    "holdoutLossPercent": {
+      "general": 0.33012602569839095,
+      "mobile": 0.7236140603497772
+    },
+    "exactNativeLightSamples": 2448074,
+    "closeApproach": {
+      "desktopWorstMissingPercent": 0.2284,
+      "mobileWorstMissingPercent": 0.2856,
+      "z3_2NativeRayHits": 21504,
+      "z3_2MissingHits": 0
+    }
+  },
+  "perimeter": {
+    "file": "perimeter-continuation.native-light.compressed.glb",
+    "bytes": 1789480,
+    "sha256": "3e5e512a21af2d6fe69e32fc0450891ef5930ba875f6a4e7b3981fc176da81f3",
+    "scope": "physical side continuation from actual source stone geometry/materials; unseen extension interpretive, no modeled interior"
+  }
+}
