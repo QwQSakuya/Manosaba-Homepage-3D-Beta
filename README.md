@@ -1,10 +1,9 @@
-# Manosaba Homepage 3D Beta
+# Manosaba Homepage 3D Beta — spatial entrance
 
-Static Memory Theatre homepage beta with the genuine V37 Gateway/entrance model. The original homepage navigation, thirteen featured background scenes, native settings, search and progress filtering remain available. Normal and phone geometry are selected at runtime; Efficiency retains the original source CG.
+Standalone static GitHub Pages homepage at the existing project subpath. Uses the native Memory Theatre header, typography, settings and search, with the V37 mansion entrance rendered as one real Three.js scene. There is no 2D CG background selection strip.
 
-- Interactive library/Story: [Manosaba Library 3D Beta](https://qwqsakuya.github.io/Manosaba-Library-3D-Beta/)
-- Full original archive and other pages: [Manosaba Library](https://manosaba-library.com/)
+Drag across the scene to move laterally or forward/backward; wheel and arrow/WASD keys move the same bounded world camera. The actual oak door is raycast-interactive; the small projected Library label is an accessible direct link to the same route. Story in the native header/menu also leads to the existing library beta, using the completed physical approach frames and native page transition when available. Efficiency, reduced motion, unsupported WebGL or a still-loading scene retain the original direct navigation. The original Gateway CG is only a startup/resource fallback, not a scene switcher.
 
-Selecting Story from the Library background enters the actual existing interactive library directly; Gateway and other featured backgrounds retain the native brief page wipe. This beta is intentionally the homepage, not a duplicate of the full original archive.
+The general near-detail model loads on intentional forward exploration or doorway activation, never on initial load or direct menu access; portrait phones retain their smaller approved model. All geometry assets have verified byte lengths and SHA-256. Motion raster resolution adapts in place without changing aspect or field of view, then restores sharp settled rendering.
 
-The existing artwork and native design belong to the original Manosaba Library project. See its original credits page for attribution. Open-source vendor/font license files are included with their assets.
+The physical entrance is bounded exterior navigation, not a complete walkable mansion or modeled interior. Other original content pages and image search results route to the canonical full site. The independent interactive library beta and production site are not changed.
