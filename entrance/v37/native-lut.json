@@ -1,0 +1,11 @@
+{
+  "engine": "Actual installed Blender AgX Medium High Contrast -> sRGB display-linear from native save_render, exposure 0 (renderer applies native source .10)",
+  "size": 33,
+  "maxSceneLinear": 256.0,
+  "gain": 4096.0,
+  "logRange": 20.000001375860553,
+  "byteLength": 287496,
+  "sha256": "8186293ac026386462b1b3a5140287960cfe55c8ee642d7d6e8ee636eb9af1cd",
+  "format": "RGBA16F little endian x=R/y=G/z=B",
+  "nativeLook": "AgX - Medium High Contrast"
+}

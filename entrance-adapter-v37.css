@@ -1,0 +1,11 @@
+/* No new UI. The canvas is the exposure's real scene image, below every
+   original title, control, shade, moth/secret and native transition. */
+.entrance-scene-layer{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .72s cubic-bezier(.23,.57,.29,1);overflow:hidden}
+.entrance-scene-layer[data-ready=true]{opacity:1}
+.entrance-scene-layer[data-suspended=true]{visibility:hidden;opacity:0;transition:none}
+.entrance-scene-layer canvas{display:block;width:100%;height:100%;pointer-events:none}
+/* Gateway has dark geometry already; retain the original shade at both
+   strong typographic edges but soften its mid-frame heaviness. */
+.projection[data-entrance-live]>.shade{transition:opacity .55s ease}
+.projection[data-entrance-live=true]>.shade{opacity:.84}
+@media(prefers-reduced-motion:reduce){.entrance-scene-layer,.projection[data-entrance-live=true]>.shade{transition:none}}

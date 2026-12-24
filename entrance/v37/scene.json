@@ -1,0 +1,3969 @@
+{
+  "source": "Entrance-V37-Editable.blend",
+  "sha256": "1f3472541e6d1571f8ac2508f1434f32d58393df62229ca7db10b0e7ea048f4e",
+  "sourceSaved": false,
+  "cameraWorld": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      -4.371138828673793e-08,
+      1.7000000476837158
+    ],
+    [
+      0.0,
+      4.371138828673793e-08,
+      1.0,
+      25.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "projection": [
+    [
+      1.3333332538604736,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      2.6666665077209473,
+      0.3020833134651184,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -1.000333309173584,
+      -0.10001666843891144
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0,
+      0.0
+    ]
+  ],
+  "refResolution": [
+    1536,
+    768
+  ],
+  "units": "m, glTF Y-up; world x,z,-y",
+  "nativeViewTransform": "AgX",
+  "nativeLook": "AgX - Medium High Contrast",
+  "nativeExposure": 0.10000000149011612,
+  "nativeGamma": 1.0,
+  "scope": "Authorized isolated current-source technical web draft; source mesh visibility selection bounded views, direct PBR lighting/material-space draft not native irradiance final, no source CG projection",
+  "lights": [
+    {
+      "name": "Sun • high rear-left source daylight",
+      "type": "SUN",
+      "energy": 2.200000047683716,
+      "color": [
+        1.0,
+        0.9660000205039978,
+        0.9229999780654907
+      ],
+      "size": 1,
+      "sizeY": 1,
+      "shape": "",
+      "angle": 0.24434609711170197,
+      "matrixWorld": [
+        [
+          0.8584519028663635,
+          0.1312236189842224,
+          -0.4958232045173645,
+          -6.0
+        ],
+        [
+          0.4067366421222687,
+          0.41474097967147827,
+          0.8139749765396118,
+          13.0
+        ],
+        [
+          0.31245094537734985,
+          -0.9004278182983398,
+          0.3026617169380188,
+          -7.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Source near-left low reflected garden daylight",
+      "type": "AREA",
+      "energy": 107.0,
+      "color": [
+        0.9800000190734863,
+        1.0,
+        0.8700000047683716
+      ],
+      "size": 6.5,
+      "sizeY": 1.0,
+      "shape": "DISK",
+      "angle": 0.1,
+      "matrixWorld": [
+        [
+          -0.7755619883537292,
+          0.4959372878074646,
+          -0.39057624340057373,
+          -6.0
+        ],
+        [
+          2.995907877334503e-08,
+          0.6187136769294739,
+          0.7856165766716003,
+          4.199999809265137
+        ],
+        [
+          0.6312714219093323,
+          0.6092943549156189,
+          -0.4798508286476135,
+          16.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Broad cool sky facade fill",
+      "type": "AREA",
+      "energy": 840.0,
+      "color": [
+        0.8799999952316284,
+        0.9399999976158142,
+        1.0
+      ],
+      "size": 18.0,
+      "sizeY": 1.0,
+      "shape": "DISK",
+      "angle": 0.1,
+      "matrixWorld": [
+        [
+          0.9486832618713379,
+          0.1877545863389969,
+          -0.2544568181037903,
+          -3.0
+        ],
+        [
+          2.147762678816889e-08,
+          0.804662823677063,
+          0.5937320590019226,
+          11.0
+        ],
+        [
+          0.31622785329818726,
+          -0.5632636547088623,
+          0.763370156288147,
+          9.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Ground-side pale sunlight on right woodland trunks",
+      "type": "AREA",
+      "energy": 275.0,
+      "color": [
+        1.0,
+        0.9700000286102295,
+        0.7900000214576721
+      ],
+      "size": 5.0,
+      "sizeY": 1.0,
+      "shape": "DISK",
+      "angle": 0.1,
+      "matrixWorld": [
+        [
+          0.9838699102401733,
+          -0.03903596103191376,
+          0.1745743453502655,
+          11.0
+        ],
+        [
+          -1.2838849983154432e-09,
+          0.9759001135826111,
+          0.2182176262140274,
+          4.599999904632568
+        ],
+        [
+          -0.17888545989990234,
+          -0.21469774842262268,
+          0.9601587653160095,
+          15.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Source right-tree reflected daylight",
+      "type": "AREA",
+      "energy": 625.0,
+      "color": [
+        0.9900000095367432,
+        1.0,
+        0.8999999761581421
+      ],
+      "size": 7.5,
+      "sizeY": 1.0,
+      "shape": "DISK",
+      "angle": 0.1,
+      "matrixWorld": [
+        [
+          0.8944271802902222,
+          -0.19008609652519226,
+          0.40480533242225647,
+          13.0
+        ],
+        [
+          -1.1668199739744978e-08,
+          0.9051720499992371,
+          0.425045371055603,
+          7.400000095367432
+        ],
+        [
+          -0.44721367955207825,
+          -0.38017213344573975,
+          0.8096104264259338,
+          9.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "High tower silver afternoon sky fill",
+      "type": "AREA",
+      "energy": 245.0,
+      "color": [
+        0.9100000262260437,
+        0.9599999785423279,
+        1.0
+      ],
+      "size": 6.0,
+      "sizeY": 1.0,
+      "shape": "DISK",
+      "angle": 0.1,
+      "matrixWorld": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.7160001993179321,
+          0.6981000900268555,
+          14.0
+        ],
+        [
+          0.0,
+          -0.6981000900268555,
+          0.7160001993179321,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Dappled bright canopy source reflected daylight",
+      "type": "AREA",
+      "energy": 335.0,
+      "color": [
+        0.9700000286102295,
+        1.0,
+        0.9100000262260437
+      ],
+      "size": 4.199999809265137,
+      "sizeY": 1.0,
+      "shape": "DISK",
+      "angle": 0.1,
+      "matrixWorld": [
+        [
+          0.9397934079170227,
+          0.10046481341123581,
+          -0.32664230465888977,
+          -9.0
+        ],
+        [
+          2.7908185984415468e-08,
+          0.9558122754096985,
+          0.29397761821746826,
+          8.5
+        ],
+        [
+          0.341743141412735,
+          -0.27627822756767273,
+          0.898266077041626,
+          5.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Soft cool moss shade beneath left woodland",
+      "type": "AREA",
+      "energy": 68.0,
+      "color": [
+        0.699999988079071,
+        0.9300000071525574,
+        1.0
+      ],
+      "size": 4.5,
+      "sizeY": 1.0,
+      "shape": "DISK",
+      "angle": 0.1,
+      "matrixWorld": [
+        [
+          0.9987523555755615,
+          0.001246481784619391,
+          -0.04992201179265976,
+          -8.399999618530273
+        ],
+        [
+          2.998587822489185e-09,
+          0.999688446521759,
+          0.02496086247265339,
+          3.0
+        ],
+        [
+          0.049937568604946136,
+          -0.024929719045758247,
+          0.9984411597251892,
+          9.800000190734863
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Sunlit source meadow foreground",
+      "type": "AREA",
+      "energy": 66.0,
+      "color": [
+        0.8799999952316284,
+        0.9900000095367432,
+        1.0
+      ],
+      "size": 8.5,
+      "sizeY": 1.0,
+      "shape": "DISK",
+      "angle": 0.1,
+      "matrixWorld": [
+        [
+          0.9916003942489624,
+          0.12137439846992493,
+          -0.044686634093523026,
+          -1.2999999523162842
+        ],
+        [
+          -1.2138459126731505e-09,
+          0.3454994261264801,
+          0.938418984413147,
+          6.300000190734863
+        ],
+        [
+          0.12933924794197083,
+          -0.9305366277694702,
+          0.3425973653793335,
+          19.799999237060547
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Sunlit lower right flower beds",
+      "type": "AREA",
+      "energy": 125.0,
+      "color": [
+        0.9300000071525574,
+        0.9900000095367432,
+        0.8700000047683716
+      ],
+      "size": 4.800000190734863,
+      "sizeY": 1.0,
+      "shape": "DISK",
+      "angle": 0.1,
+      "matrixWorld": [
+        [
+          0.765704870223999,
+          -0.5476217865943909,
+          0.33735206723213196,
+          7.099999904632568
+        ],
+        [
+          3.5014455335158345e-08,
+          0.5244966745376587,
+          0.8514124751091003,
+          5.699999809265137
+        ],
+        [
+          -0.6431920528411865,
+          -0.6519306898117065,
+          0.4016096889972687,
+          12.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "ambient": {
+    "color": [
+      0.6307571530342102,
+      0.6795424818992615,
+      0.7379103899002075
+    ],
+    "strength": 0.6100000143051147
+  },
+  "fog": {
+    "start": 1.5,
+    "depth": 45.0,
+    "maxMix": 0.024,
+    "color": [
+      0.48,
+      0.6,
+      0.69
+    ]
+  },
+  "assets": [
+    {
+      "file": "overview.glb",
+      "bytes": 35457596,
+      "sha256": "34dd3887c27e8baa08918a62cbc7496075ae231f23cda4330658a5686620973c",
+      "drawNodes": 156,
+      "triangles": 621813,
+      "records": [
+        {
+          "name": "Lancet stained glass • -6.40 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 23,
+          "vertices": 26,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -5.50 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 23,
+          "vertices": 25,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -4.05 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 26,
+          "vertices": 28,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -3.04 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 31,
+          "vertices": 36,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 2.85 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 31,
+          "vertices": 33,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 3.88 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 27,
+          "vertices": 29,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 5.32 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 25,
+          "vertices": 28,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 6.35 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 27,
+          "vertices": 30,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 7.65 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 21,
+          "vertices": 23,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 8.68 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 18,
+          "vertices": 21,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -9.27 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 8,
+          "vertices": 10,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -7.60 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 7,
+          "vertices": 9,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -6.03 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 7,
+          "vertices": 10,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -3.53 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 30,
+          "vertices": 32,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 3.31 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 33,
+          "vertices": 35,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 5.86 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 23,
+          "vertices": 25,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 8.66 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 22,
+          "vertices": 24,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Actual scalloped statue niche cut through stone | Portal niche dark aged neutral carved stone",
+          "sourceTriangles": 22,
+          "vertices": 25,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Actual hollow trefoil relief • 713 | Portal niche dark aged neutral carved stone",
+          "sourceTriangles": 129,
+          "vertices": 189,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Actual hollow trefoil relief • 819 | Portal niche dark aged neutral carved stone",
+          "sourceTriangles": 132,
+          "vertices": 188,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Saint statue carved head | Weathered carved grey saint",
+          "sourceTriangles": 240,
+          "vertices": 246,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Saint statue face nose | Weathered carved grey saint",
+          "sourceTriangles": 22,
+          "vertices": 57,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Actual stone rose gable with recessed circular opening | Sculpted limestone grey trim",
+          "sourceTriangles": 100,
+          "vertices": 140,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "19 • Actual continuous below-grade structural stone foundatio | Recessed moulding shadows",
+          "sourceTriangles": 484,
+          "vertices": 1056,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "20 • Three solid stair risers and fitted top door landing | Recessed moulding shadows",
+          "sourceTriangles": 132,
+          "vertices": 288,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "20 • Three solid stair risers and fitted top door landing | Sculpted limestone grey trim",
+          "sourceTriangles": 220,
+          "vertices": 480,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "20 • Three solid stair risers and fitted top door landing | Weathered raised limestone edges",
+          "sourceTriangles": 44,
+          "vertices": 96,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "02 • Wall backing and dark recessed chamber masonry | Dark lime mortar recess",
+          "sourceTriangles": 3481,
+          "vertices": 7933,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 00",
+          "sourceTriangles": 3290,
+          "vertices": 7944,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 01",
+          "sourceTriangles": 3346,
+          "vertices": 8053,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 02",
+          "sourceTriangles": 3807,
+          "vertices": 9171,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 03",
+          "sourceTriangles": 3352,
+          "vertices": 8109,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 04",
+          "sourceTriangles": 3047,
+          "vertices": 7351,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 05",
+          "sourceTriangles": 3662,
+          "vertices": 8820,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Perimeter rough large blue-green ashlar 0",
+          "sourceTriangles": 1171,
+          "vertices": 2824,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Perimeter rough large blue-green ashlar 1",
+          "sourceTriangles": 946,
+          "vertices": 2259,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Perimeter rough large blue-green ashlar 2",
+          "sourceTriangles": 1467,
+          "vertices": 3536,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Perimeter rough large blue-green ashlar 3",
+          "sourceTriangles": 1328,
+          "vertices": 3207,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Perimeter rough large blue-green ashlar 4",
+          "sourceTriangles": 1080,
+          "vertices": 2579,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Sculpted limestone grey trim",
+          "sourceTriangles": 8428,
+          "vertices": 18375,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Weathered raised limestone edges",
+          "sourceTriangles": 8357,
+          "vertices": 19141,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Recessed moulding shadows",
+          "sourceTriangles": 9740,
+          "vertices": 20936,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Weathered carved grey saint",
+          "sourceTriangles": 481,
+          "vertices": 1025,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Portal niche dark aged neutral carved stone",
+          "sourceTriangles": 3221,
+          "vertices": 6857,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Portal niche pale weathered raised ornament",
+          "sourceTriangles": 2203,
+          "vertices": 4823,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Slates weathered burgundy 0",
+          "sourceTriangles": 897,
+          "vertices": 1959,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Slates weathered burgundy 1",
+          "sourceTriangles": 982,
+          "vertices": 2128,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Slates weathered burgundy 2",
+          "sourceTriangles": 976,
+          "vertices": 2122,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Slates weathered burgundy 3",
+          "sourceTriangles": 935,
+          "vertices": 2037,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Tower blue-grey slate 0",
+          "sourceTriangles": 242,
+          "vertices": 496,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Tower blue-grey slate 1",
+          "sourceTriangles": 244,
+          "vertices": 502,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Central tower charcoal blue-mauve weathered slate",
+          "sourceTriangles": 1365,
+          "vertices": 3011,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "05 • Forged iron doors, ridges, decorative straps | Oxidized forged iron",
+          "sourceTriangles": 2695,
+          "vertices": 4693,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "06 • Actual vertical double oak door leaves | Aged oak plank 0",
+          "sourceTriangles": 204,
+          "vertices": 430,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "06 • Actual vertical double oak door leaves | Aged oak plank 1",
+          "sourceTriangles": 204,
+          "vertices": 430,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "06 • Actual vertical double oak door leaves | Aged oak plank 2",
+          "sourceTriangles": 376,
+          "vertices": 810,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "06 • Actual vertical double oak door leaves | Aged oak plank 3",
+          "sourceTriangles": 156,
+          "vertices": 330,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "07 • Dark recesses and shadowed dormer interiors | Deep arch recess",
+          "sourceTriangles": 628,
+          "vertices": 905,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "07b • Actual deep dark statue recess masonry and stone reveal | Deep shadowed actual stone alcove ashlar",
+          "sourceTriangles": 97,
+          "vertices": 203,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "08 • Garden ground and soil bed | Uneven moss and lawn ground",
+          "sourceTriangles": 12,
+          "vertices": 24,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "08 • Garden ground and soil bed | Actual dark irregular flagstone mortar joints",
+          "sourceTriangles": 1920,
+          "vertices": 3840,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "21 • Real irregular near-flush garden soil shoulders | Uneven moss and lawn ground",
+          "sourceTriangles": 7440,
+          "vertices": 14880,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "09 • Irregular field-stone slabs and steps, real polygon soli | Path irregular grey field stone 0",
+          "sourceTriangles": 10468,
+          "vertices": 16198,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "09 • Irregular field-stone slabs and steps, real polygon soli | Path irregular grey field stone 1",
+          "sourceTriangles": 10788,
+          "vertices": 16692,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "09 • Irregular field-stone slabs and steps, real polygon soli | Path irregular grey field stone 2",
+          "sourceTriangles": 9072,
+          "vertices": 14038,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "09 • Irregular field-stone slabs and steps, real polygon soli | Path irregular grey field stone 3",
+          "sourceTriangles": 10504,
+          "vertices": 16236,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "09 • Irregular field-stone slabs and steps, real polygon soli | Path irregular grey field stone 4",
+          "sourceTriangles": 11612,
+          "vertices": 17958,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "09 • Irregular field-stone slabs and steps, real polygon soli | Actual pale worn fieldstone arrises",
+          "sourceTriangles": 117816,
+          "vertices": 235632,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "10 • Front entry crosswalk real paving | Path irregular grey field stone 0",
+          "sourceTriangles": 1012,
+          "vertices": 2208,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "10 • Front entry crosswalk real paving | Path irregular grey field stone 1",
+          "sourceTriangles": 1232,
+          "vertices": 2688,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "10 • Front entry crosswalk real paving | Path irregular grey field stone 2",
+          "sourceTriangles": 1232,
+          "vertices": 2688,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "10 • Front entry crosswalk real paving | Path irregular grey field stone 3",
+          "sourceTriangles": 1144,
+          "vertices": 2496,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "10 • Front entry crosswalk real paving | Path irregular grey field stone 4",
+          "sourceTriangles": 792,
+          "vertices": 1728,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 0",
+          "sourceTriangles": 5717,
+          "vertices": 17101,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 1",
+          "sourceTriangles": 5402,
+          "vertices": 16166,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 2",
+          "sourceTriangles": 5690,
+          "vertices": 17004,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 3",
+          "sourceTriangles": 9640,
+          "vertices": 28868,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 4",
+          "sourceTriangles": 11368,
+          "vertices": 34046,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 5",
+          "sourceTriangles": 5917,
+          "vertices": 17693,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 6",
+          "sourceTriangles": 5816,
+          "vertices": 17396,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 7",
+          "sourceTriangles": 7333,
+          "vertices": 21941,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "12 • Mature arbor trunks, branching twigs and bark | Tree bark warm moss grey",
+          "sourceTriangles": 3393,
+          "vertices": 7782,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "12 • Mature arbor trunks, branching twigs and bark | Old damp moss-lit bark",
+          "sourceTriangles": 938,
+          "vertices": 1631,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 0",
+          "sourceTriangles": 4279,
+          "vertices": 7197,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 1",
+          "sourceTriangles": 3959,
+          "vertices": 6750,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 2",
+          "sourceTriangles": 3896,
+          "vertices": 6628,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 3",
+          "sourceTriangles": 1689,
+          "vertices": 2325,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 4",
+          "sourceTriangles": 1741,
+          "vertices": 2390,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 5",
+          "sourceTriangles": 1659,
+          "vertices": 2257,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 0",
+          "sourceTriangles": 203,
+          "vertices": 385,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 1",
+          "sourceTriangles": 185,
+          "vertices": 332,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 2",
+          "sourceTriangles": 8195,
+          "vertices": 13562,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 3",
+          "sourceTriangles": 8400,
+          "vertices": 13707,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 4",
+          "sourceTriangles": 7833,
+          "vertices": 12847,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 5",
+          "sourceTriangles": 7948,
+          "vertices": 13017,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 6",
+          "sourceTriangles": 8280,
+          "vertices": 13471,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Foreground hedge physical deep leaf pigment 00",
+          "sourceTriangles": 4914,
+          "vertices": 7396,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Foreground hedge physical deep leaf pigment 01",
+          "sourceTriangles": 4949,
+          "vertices": 7525,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Foreground hedge physical deep leaf pigment 02",
+          "sourceTriangles": 4798,
+          "vertices": 7313,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Foreground hedge physical deep leaf pigment 03",
+          "sourceTriangles": 4729,
+          "vertices": 7140,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 2",
+          "sourceTriangles": 618,
+          "vertices": 1573,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 3",
+          "sourceTriangles": 959,
+          "vertices": 2317,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 4",
+          "sourceTriangles": 597,
+          "vertices": 1521,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 5",
+          "sourceTriangles": 730,
+          "vertices": 1826,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 6",
+          "sourceTriangles": 222,
+          "vertices": 666,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual white flower corollas | white 0",
+          "sourceTriangles": 3580,
+          "vertices": 10740,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual white flower corollas | white 1",
+          "sourceTriangles": 3536,
+          "vertices": 10608,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual white flower corollas | white 2",
+          "sourceTriangles": 3328,
+          "vertices": 9984,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual rose flower corollas | rose 0",
+          "sourceTriangles": 2296,
+          "vertices": 6888,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual rose flower corollas | rose 1",
+          "sourceTriangles": 2236,
+          "vertices": 6708,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual rose flower corollas | rose 2",
+          "sourceTriangles": 2300,
+          "vertices": 6900,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual purple flower corollas | purple 0",
+          "sourceTriangles": 1380,
+          "vertices": 2760,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual purple flower corollas | purple 1",
+          "sourceTriangles": 1320,
+          "vertices": 2640,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual purple flower corollas | purple 2",
+          "sourceTriangles": 1380,
+          "vertices": 2760,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual yellow flower corollas | yellow 0",
+          "sourceTriangles": 4092,
+          "vertices": 12276,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual yellow flower corollas | yellow 1",
+          "sourceTriangles": 4364,
+          "vertices": 13092,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 0",
+          "sourceTriangles": 1864,
+          "vertices": 3107,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 1",
+          "sourceTriangles": 1781,
+          "vertices": 2925,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 2",
+          "sourceTriangles": 1955,
+          "vertices": 3224,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 3",
+          "sourceTriangles": 1901,
+          "vertices": 3164,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 4",
+          "sourceTriangles": 1903,
+          "vertices": 3165,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 0",
+          "sourceTriangles": 4458,
+          "vertices": 6830,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 1",
+          "sourceTriangles": 4655,
+          "vertices": 7293,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 2",
+          "sourceTriangles": 4587,
+          "vertices": 7164,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 3",
+          "sourceTriangles": 4881,
+          "vertices": 7663,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 4",
+          "sourceTriangles": 2205,
+          "vertices": 3563,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 5",
+          "sourceTriangles": 2249,
+          "vertices": 3603,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 6",
+          "sourceTriangles": 2059,
+          "vertices": 3288,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 7",
+          "sourceTriangles": 2248,
+          "vertices": 3594,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 8",
+          "sourceTriangles": 2357,
+          "vertices": 3772,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 0",
+          "sourceTriangles": 1979,
+          "vertices": 3231,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 1",
+          "sourceTriangles": 13671,
+          "vertices": 21516,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 2",
+          "sourceTriangles": 14055,
+          "vertices": 22095,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 3",
+          "sourceTriangles": 13876,
+          "vertices": 21729,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 4",
+          "sourceTriangles": 13663,
+          "vertices": 21597,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 5",
+          "sourceTriangles": 12763,
+          "vertices": 19940,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 6",
+          "sourceTriangles": 1644,
+          "vertices": 2510,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 1",
+          "sourceTriangles": 7532,
+          "instances": 1883,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 2",
+          "sourceTriangles": 7796,
+          "instances": 1949,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 3",
+          "sourceTriangles": 7856,
+          "instances": 1964,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 4",
+          "sourceTriangles": 2500,
+          "instances": 625,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 5",
+          "sourceTriangles": 2404,
+          "instances": 601,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Spruce foliage 2",
+          "sourceTriangles": 3265,
+          "vertices": 6622,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Spruce foliage 3",
+          "sourceTriangles": 3738,
+          "vertices": 8154,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Spruce foliage 4",
+          "sourceTriangles": 2735,
+          "vertices": 5307,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Spruce foliage 5",
+          "sourceTriangles": 2146,
+          "vertices": 4803,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Old foreground pine dark olive frond 0",
+          "sourceTriangles": 2286,
+          "vertices": 3613,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Old foreground pine dark olive frond 1",
+          "sourceTriangles": 6289,
+          "vertices": 9517,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Old foreground pine dark olive frond 2",
+          "sourceTriangles": 8202,
+          "vertices": 12551,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Old foreground pine dark olive frond 3",
+          "sourceTriangles": 8190,
+          "vertices": 12375,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Old foreground pine dark olive frond 4",
+          "sourceTriangles": 6134,
+          "vertices": 9251,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Old foreground pine dark olive frond 5",
+          "sourceTriangles": 2327,
+          "vertices": 3566,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "FULL_DETAIL • Actual fine botanical twig scaffolds | Tree bark warm moss grey",
+          "sourceTriangles": 399,
+          "vertices": 1131,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "FULL_DETAIL • Actual fine botanical twig scaffolds | Old damp moss-lit bark",
+          "sourceTriangles": 1244,
+          "vertices": 3368,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "FULL_DETAIL • Actual slender leaf petiole attachments | Tree bark warm moss grey",
+          "sourceTriangles": 1012,
+          "vertices": 3034,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "FULL_DETAIL • Actual slender leaf petiole attachments | Old damp moss-lit bark",
+          "sourceTriangles": 3836,
+          "vertices": 11506,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        }
+      ]
+    },
+    {
+      "file": "near-detail.glb",
+      "bytes": 23875160,
+      "sha256": "70d5e767eb93b1c72df9955b23a88e75c220893ed9269730a51b3da50ee6cb75",
+      "drawNodes": 129,
+      "triangles": 457160,
+      "records": [
+        {
+          "name": "Lancet stained glass • -6.40 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 3,
+          "vertices": 9,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -5.50 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 3,
+          "vertices": 7,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -4.05 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 4,
+          "vertices": 12,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -3.04 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 4,
+          "vertices": 12,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 2.85 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 5,
+          "vertices": 13,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 3.88 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 2,
+          "vertices": 6,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 5.32 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 3,
+          "vertices": 9,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 6.35 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 1,
+          "vertices": 3,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 7.65 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 2,
+          "vertices": 4,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 8.68 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 4,
+          "vertices": 11,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -9.27 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 4,
+          "vertices": 8,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -6.03 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 5,
+          "vertices": 11,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -3.53 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 6,
+          "vertices": 17,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 3.31 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 5,
+          "vertices": 15,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 5.86 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 2,
+          "vertices": 6,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 8.66 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 1,
+          "vertices": 3,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Actual scalloped statue niche cut through stone | Portal niche dark aged neutral carved stone",
+          "sourceTriangles": 9,
+          "vertices": 27,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Actual hollow trefoil relief • 713 | Portal niche dark aged neutral carved stone",
+          "sourceTriangles": 16,
+          "vertices": 48,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Actual hollow trefoil relief • 819 | Portal niche dark aged neutral carved stone",
+          "sourceTriangles": 14,
+          "vertices": 40,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Saint statue carved head | Weathered carved grey saint",
+          "sourceTriangles": 53,
+          "vertices": 119,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Saint statue carved hair | Weathered carved grey saint",
+          "sourceTriangles": 6,
+          "vertices": 14,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Saint statue face nose | Weathered carved grey saint",
+          "sourceTriangles": 24,
+          "vertices": 61,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Actual stone rose gable with recessed circular opening | Sculpted limestone grey trim",
+          "sourceTriangles": 17,
+          "vertices": 49,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "02 • Wall backing and dark recessed chamber masonry | Dark lime mortar recess",
+          "sourceTriangles": 14994,
+          "vertices": 30810,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 00",
+          "sourceTriangles": 27066,
+          "vertices": 58999,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 01",
+          "sourceTriangles": 23022,
+          "vertices": 50161,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 02",
+          "sourceTriangles": 22762,
+          "vertices": 49643,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 03",
+          "sourceTriangles": 23867,
+          "vertices": 52209,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 04",
+          "sourceTriangles": 24026,
+          "vertices": 52391,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 05",
+          "sourceTriangles": 24013,
+          "vertices": 52431,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Perimeter rough large blue-green ashlar 0",
+          "sourceTriangles": 76,
+          "vertices": 208,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Perimeter rough large blue-green ashlar 1",
+          "sourceTriangles": 86,
+          "vertices": 214,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Perimeter rough large blue-green ashlar 2",
+          "sourceTriangles": 171,
+          "vertices": 438,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Perimeter rough large blue-green ashlar 3",
+          "sourceTriangles": 69,
+          "vertices": 178,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Perimeter rough large blue-green ashlar 4",
+          "sourceTriangles": 41,
+          "vertices": 114,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Sculpted limestone grey trim",
+          "sourceTriangles": 26762,
+          "vertices": 33022,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Weathered raised limestone edges",
+          "sourceTriangles": 34235,
+          "vertices": 42479,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Recessed moulding shadows",
+          "sourceTriangles": 64304,
+          "vertices": 73369,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Weathered carved grey saint",
+          "sourceTriangles": 3731,
+          "vertices": 4812,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Portal niche dark aged neutral carved stone",
+          "sourceTriangles": 38967,
+          "vertices": 40454,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Portal niche pale weathered raised ornament",
+          "sourceTriangles": 19739,
+          "vertices": 23894,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Slates weathered burgundy 0",
+          "sourceTriangles": 135,
+          "vertices": 363,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Slates weathered burgundy 1",
+          "sourceTriangles": 117,
+          "vertices": 305,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Slates weathered burgundy 2",
+          "sourceTriangles": 163,
+          "vertices": 425,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Slates weathered burgundy 3",
+          "sourceTriangles": 150,
+          "vertices": 388,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Central tower charcoal blue-mauve weathered slate",
+          "sourceTriangles": 1,
+          "vertices": 3,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "05 • Forged iron doors, ridges, decorative straps | Oxidized forged iron",
+          "sourceTriangles": 11105,
+          "vertices": 11394,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "07 • Dark recesses and shadowed dormer interiors | Deep arch recess",
+          "sourceTriangles": 2227,
+          "vertices": 3774,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "07b • Actual deep dark statue recess masonry and stone reveal | Deep shadowed actual stone alcove ashlar",
+          "sourceTriangles": 2191,
+          "vertices": 4807,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 0",
+          "sourceTriangles": 1346,
+          "vertices": 4026,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 1",
+          "sourceTriangles": 1290,
+          "vertices": 3864,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 2",
+          "sourceTriangles": 1346,
+          "vertices": 4030,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 3",
+          "sourceTriangles": 2247,
+          "vertices": 6733,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 4",
+          "sourceTriangles": 2493,
+          "vertices": 7473,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 5",
+          "sourceTriangles": 1331,
+          "vertices": 3983,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 6",
+          "sourceTriangles": 1269,
+          "vertices": 3797,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 7",
+          "sourceTriangles": 1701,
+          "vertices": 5091,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "12 • Mature arbor trunks, branching twigs and bark | Tree bark warm moss grey",
+          "sourceTriangles": 915,
+          "vertices": 2520,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "12 • Mature arbor trunks, branching twigs and bark | Old damp moss-lit bark",
+          "sourceTriangles": 73,
+          "vertices": 197,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 0",
+          "sourceTriangles": 1139,
+          "vertices": 2575,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 1",
+          "sourceTriangles": 1211,
+          "vertices": 2691,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 2",
+          "sourceTriangles": 1126,
+          "vertices": 2576,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 3",
+          "sourceTriangles": 462,
+          "vertices": 815,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 4",
+          "sourceTriangles": 422,
+          "vertices": 784,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 5",
+          "sourceTriangles": 418,
+          "vertices": 748,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 0",
+          "sourceTriangles": 323,
+          "vertices": 641,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 1",
+          "sourceTriangles": 291,
+          "vertices": 552,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 2",
+          "sourceTriangles": 5005,
+          "vertices": 10229,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 3",
+          "sourceTriangles": 5020,
+          "vertices": 10301,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 4",
+          "sourceTriangles": 4546,
+          "vertices": 9334,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 5",
+          "sourceTriangles": 4585,
+          "vertices": 9450,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 6",
+          "sourceTriangles": 4731,
+          "vertices": 9793,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Foreground hedge physical deep leaf pigment 00",
+          "sourceTriangles": 2,
+          "vertices": 4,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Foreground hedge physical deep leaf pigment 03",
+          "sourceTriangles": 1,
+          "vertices": 3,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 2",
+          "sourceTriangles": 192,
+          "vertices": 526,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 3",
+          "sourceTriangles": 292,
+          "vertices": 740,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 4",
+          "sourceTriangles": 178,
+          "vertices": 484,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 5",
+          "sourceTriangles": 217,
+          "vertices": 577,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 6",
+          "sourceTriangles": 9,
+          "vertices": 27,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual white flower corollas | white 0",
+          "sourceTriangles": 492,
+          "vertices": 1476,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual white flower corollas | white 1",
+          "sourceTriangles": 464,
+          "vertices": 1392,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual white flower corollas | white 2",
+          "sourceTriangles": 472,
+          "vertices": 1416,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual rose flower corollas | rose 0",
+          "sourceTriangles": 212,
+          "vertices": 636,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual rose flower corollas | rose 1",
+          "sourceTriangles": 284,
+          "vertices": 852,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual rose flower corollas | rose 2",
+          "sourceTriangles": 232,
+          "vertices": 696,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual purple flower corollas | purple 0",
+          "sourceTriangles": 60,
+          "vertices": 120,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual purple flower corollas | purple 2",
+          "sourceTriangles": 60,
+          "vertices": 120,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual yellow flower corollas | yellow 0",
+          "sourceTriangles": 620,
+          "vertices": 1860,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual yellow flower corollas | yellow 1",
+          "sourceTriangles": 528,
+          "vertices": 1584,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 0",
+          "sourceTriangles": 861,
+          "vertices": 1883,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 1",
+          "sourceTriangles": 891,
+          "vertices": 1879,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 2",
+          "sourceTriangles": 914,
+          "vertices": 1977,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 3",
+          "sourceTriangles": 891,
+          "vertices": 1937,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 4",
+          "sourceTriangles": 873,
+          "vertices": 1869,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 0",
+          "sourceTriangles": 1681,
+          "vertices": 3638,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 1",
+          "sourceTriangles": 1833,
+          "vertices": 4018,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 2",
+          "sourceTriangles": 1777,
+          "vertices": 3827,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 3",
+          "sourceTriangles": 2015,
+          "vertices": 4364,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 4",
+          "sourceTriangles": 881,
+          "vertices": 1906,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 5",
+          "sourceTriangles": 868,
+          "vertices": 1917,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 6",
+          "sourceTriangles": 869,
+          "vertices": 1871,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 7",
+          "sourceTriangles": 880,
+          "vertices": 1946,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 8",
+          "sourceTriangles": 952,
+          "vertices": 2114,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 0",
+          "sourceTriangles": 406,
+          "vertices": 880,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 1",
+          "sourceTriangles": 2471,
+          "vertices": 5516,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 2",
+          "sourceTriangles": 2589,
+          "vertices": 5733,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 3",
+          "sourceTriangles": 2473,
+          "vertices": 5505,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 4",
+          "sourceTriangles": 2519,
+          "vertices": 5644,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 5",
+          "sourceTriangles": 2178,
+          "vertices": 4871,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 6",
+          "sourceTriangles": 208,
+          "vertices": 497,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 1",
+          "sourceTriangles": 2160,
+          "instances": 540,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 2",
+          "sourceTriangles": 2036,
+          "instances": 509,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 3",
+          "sourceTriangles": 1984,
+          "instances": 496,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 4",
+          "sourceTriangles": 608,
+          "instances": 152,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 5",
+          "sourceTriangles": 556,
+          "instances": 139,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Spruce foliage 2",
+          "sourceTriangles": 1507,
+          "vertices": 3887,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Spruce foliage 3",
+          "sourceTriangles": 1777,
+          "vertices": 4611,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Spruce foliage 4",
+          "sourceTriangles": 892,
+          "vertices": 2227,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Spruce foliage 5",
+          "sourceTriangles": 679,
+          "vertices": 1840,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Old foreground pine dark olive frond 0",
+          "sourceTriangles": 102,
+          "vertices": 238,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Old foreground pine dark olive frond 1",
+          "sourceTriangles": 303,
+          "vertices": 701,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Old foreground pine dark olive frond 2",
+          "sourceTriangles": 387,
+          "vertices": 877,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Old foreground pine dark olive frond 3",
+          "sourceTriangles": 498,
+          "vertices": 1127,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Old foreground pine dark olive frond 4",
+          "sourceTriangles": 316,
+          "vertices": 736,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Old foreground pine dark olive frond 5",
+          "sourceTriangles": 154,
+          "vertices": 347,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "FULL_DETAIL • Actual fine botanical twig scaffolds | Tree bark warm moss grey",
+          "sourceTriangles": 241,
+          "vertices": 713,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "FULL_DETAIL • Actual fine botanical twig scaffolds | Old damp moss-lit bark",
+          "sourceTriangles": 269,
+          "vertices": 793,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "FULL_DETAIL • Actual slender leaf petiole attachments | Tree bark warm moss grey",
+          "sourceTriangles": 855,
+          "vertices": 2565,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "FULL_DETAIL • Actual slender leaf petiole attachments | Old damp moss-lit bark",
+          "sourceTriangles": 988,
+          "vertices": 2964,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        }
+      ]
+    },
+    {
+      "file": "mobile-overview.glb",
+      "bytes": 21945216,
+      "sha256": "0ac43db11b8279ac65efd0b564a08823aeb786bfde71af789fcff7a20168afef",
+      "drawNodes": 140,
+      "triangles": 371999,
+      "records": [
+        {
+          "name": "Lancet stained glass • -6.40 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 21,
+          "vertices": 25,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -5.50 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 22,
+          "vertices": 24,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -4.05 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 23,
+          "vertices": 25,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -3.04 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 24,
+          "vertices": 26,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 2.85 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 23,
+          "vertices": 26,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 3.88 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 23,
+          "vertices": 25,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 5.32 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 20,
+          "vertices": 22,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 6.35 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 21,
+          "vertices": 23,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 7.65 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 18,
+          "vertices": 20,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 8.68 4.23 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 16,
+          "vertices": 18,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -9.27 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 8,
+          "vertices": 10,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -7.60 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 5,
+          "vertices": 7,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -6.03 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 6,
+          "vertices": 8,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • -3.53 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 23,
+          "vertices": 25,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 3.31 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 28,
+          "vertices": 30,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 5.86 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 21,
+          "vertices": 23,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Lancet stained glass • 8.66 0.99 | Lead-glass coloured geometric source-derived ornamental panels",
+          "sourceTriangles": 20,
+          "vertices": 22,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Actual scalloped statue niche cut through stone | Portal niche dark aged neutral carved stone",
+          "sourceTriangles": 22,
+          "vertices": 25,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Actual hollow trefoil relief • 713 | Portal niche dark aged neutral carved stone",
+          "sourceTriangles": 109,
+          "vertices": 167,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Actual hollow trefoil relief • 819 | Portal niche dark aged neutral carved stone",
+          "sourceTriangles": 109,
+          "vertices": 156,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Saint statue carved head | Weathered carved grey saint",
+          "sourceTriangles": 153,
+          "vertices": 199,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Saint statue face nose | Weathered carved grey saint",
+          "sourceTriangles": 12,
+          "vertices": 34,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "Actual stone rose gable with recessed circular opening | Sculpted limestone grey trim",
+          "sourceTriangles": 93,
+          "vertices": 131,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "19 • Actual continuous below-grade structural stone foundatio | Recessed moulding shadows",
+          "sourceTriangles": 484,
+          "vertices": 1056,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "20 • Three solid stair risers and fitted top door landing | Recessed moulding shadows",
+          "sourceTriangles": 132,
+          "vertices": 288,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "20 • Three solid stair risers and fitted top door landing | Sculpted limestone grey trim",
+          "sourceTriangles": 220,
+          "vertices": 480,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "20 • Three solid stair risers and fitted top door landing | Weathered raised limestone edges",
+          "sourceTriangles": 44,
+          "vertices": 96,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "02 • Wall backing and dark recessed chamber masonry | Dark lime mortar recess",
+          "sourceTriangles": 2048,
+          "vertices": 4840,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 00",
+          "sourceTriangles": 2842,
+          "vertices": 6921,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 01",
+          "sourceTriangles": 2818,
+          "vertices": 6839,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 02",
+          "sourceTriangles": 3165,
+          "vertices": 7718,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 03",
+          "sourceTriangles": 2772,
+          "vertices": 6738,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 04",
+          "sourceTriangles": 2551,
+          "vertices": 6249,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "01 • Facade ashlar masonry authentic staggered blocks | Ashlar aged grey-green limestone 05",
+          "sourceTriangles": 3125,
+          "vertices": 7595,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Sculpted limestone grey trim",
+          "sourceTriangles": 6685,
+          "vertices": 15225,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Weathered raised limestone edges",
+          "sourceTriangles": 6323,
+          "vertices": 15297,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Recessed moulding shadows",
+          "sourceTriangles": 7814,
+          "vertices": 17524,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Weathered carved grey saint",
+          "sourceTriangles": 429,
+          "vertices": 937,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Portal niche dark aged neutral carved stone",
+          "sourceTriangles": 2720,
+          "vertices": 5796,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "03 • Carved gothic stone mouldings & tracery | Portal niche pale weathered raised ornament",
+          "sourceTriangles": 1610,
+          "vertices": 3679,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Slates weathered burgundy 0",
+          "sourceTriangles": 725,
+          "vertices": 1633,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Slates weathered burgundy 1",
+          "sourceTriangles": 793,
+          "vertices": 1781,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Slates weathered burgundy 2",
+          "sourceTriangles": 793,
+          "vertices": 1777,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Slates weathered burgundy 3",
+          "sourceTriangles": 772,
+          "vertices": 1730,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Tower blue-grey slate 0",
+          "sourceTriangles": 241,
+          "vertices": 493,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Tower blue-grey slate 1",
+          "sourceTriangles": 243,
+          "vertices": 499,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "04 • Weathered authentic pitched slate roof tiles | Central tower charcoal blue-mauve weathered slate",
+          "sourceTriangles": 1307,
+          "vertices": 2893,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "05 • Forged iron doors, ridges, decorative straps | Oxidized forged iron",
+          "sourceTriangles": 1667,
+          "vertices": 3322,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "06 • Actual vertical double oak door leaves | Aged oak plank 0",
+          "sourceTriangles": 204,
+          "vertices": 430,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "06 • Actual vertical double oak door leaves | Aged oak plank 1",
+          "sourceTriangles": 204,
+          "vertices": 430,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "06 • Actual vertical double oak door leaves | Aged oak plank 2",
+          "sourceTriangles": 376,
+          "vertices": 810,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "06 • Actual vertical double oak door leaves | Aged oak plank 3",
+          "sourceTriangles": 156,
+          "vertices": 330,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "07 • Dark recesses and shadowed dormer interiors | Deep arch recess",
+          "sourceTriangles": 519,
+          "vertices": 773,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "07b • Actual deep dark statue recess masonry and stone reveal | Deep shadowed actual stone alcove ashlar",
+          "sourceTriangles": 96,
+          "vertices": 202,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "08 • Garden ground and soil bed | Uneven moss and lawn ground",
+          "sourceTriangles": 12,
+          "vertices": 24,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "08 • Garden ground and soil bed | Actual dark irregular flagstone mortar joints",
+          "sourceTriangles": 1920,
+          "vertices": 3840,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "21 • Real irregular near-flush garden soil shoulders | Uneven moss and lawn ground",
+          "sourceTriangles": 7440,
+          "vertices": 14880,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "09 • Irregular field-stone slabs and steps, real polygon soli | Path irregular grey field stone 0",
+          "sourceTriangles": 10468,
+          "vertices": 16198,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "09 • Irregular field-stone slabs and steps, real polygon soli | Path irregular grey field stone 1",
+          "sourceTriangles": 10788,
+          "vertices": 16692,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "09 • Irregular field-stone slabs and steps, real polygon soli | Path irregular grey field stone 2",
+          "sourceTriangles": 9072,
+          "vertices": 14038,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "09 • Irregular field-stone slabs and steps, real polygon soli | Path irregular grey field stone 3",
+          "sourceTriangles": 10504,
+          "vertices": 16236,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "09 • Irregular field-stone slabs and steps, real polygon soli | Path irregular grey field stone 4",
+          "sourceTriangles": 11612,
+          "vertices": 17958,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "09 • Irregular field-stone slabs and steps, real polygon soli | Actual pale worn fieldstone arrises",
+          "sourceTriangles": 117816,
+          "vertices": 235632,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "10 • Front entry crosswalk real paving | Path irregular grey field stone 0",
+          "sourceTriangles": 1012,
+          "vertices": 2208,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "10 • Front entry crosswalk real paving | Path irregular grey field stone 1",
+          "sourceTriangles": 1232,
+          "vertices": 2688,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "10 • Front entry crosswalk real paving | Path irregular grey field stone 2",
+          "sourceTriangles": 1232,
+          "vertices": 2688,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "10 • Front entry crosswalk real paving | Path irregular grey field stone 3",
+          "sourceTriangles": 1144,
+          "vertices": 2496,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "10 • Front entry crosswalk real paving | Path irregular grey field stone 4",
+          "sourceTriangles": 792,
+          "vertices": 1728,
+          "actualMode": "indexed source triangles",
+          "contactExact": true
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 0",
+          "sourceTriangles": 2553,
+          "vertices": 7645,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 1",
+          "sourceTriangles": 2515,
+          "vertices": 7533,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 2",
+          "sourceTriangles": 2589,
+          "vertices": 7749,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 3",
+          "sourceTriangles": 4462,
+          "vertices": 13374,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 4",
+          "sourceTriangles": 5042,
+          "vertices": 15100,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 5",
+          "sourceTriangles": 2742,
+          "vertices": 8206,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 6",
+          "sourceTriangles": 2680,
+          "vertices": 8028,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "11 • Meadow actual grass blades, region-colour variation | Meadow blade 7",
+          "sourceTriangles": 3285,
+          "vertices": 9827,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "12 • Mature arbor trunks, branching twigs and bark | Tree bark warm moss grey",
+          "sourceTriangles": 1229,
+          "vertices": 2830,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "12 • Mature arbor trunks, branching twigs and bark | Old damp moss-lit bark",
+          "sourceTriangles": 12,
+          "vertices": 34,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 0",
+          "sourceTriangles": 1631,
+          "vertices": 2312,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 1",
+          "sourceTriangles": 1544,
+          "vertices": 2195,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 2",
+          "sourceTriangles": 1506,
+          "vertices": 2103,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 3",
+          "sourceTriangles": 1456,
+          "vertices": 2065,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 4",
+          "sourceTriangles": 1484,
+          "vertices": 2105,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "15 • Climbing actual ivy leaves on masonry | Ivy leaf 5",
+          "sourceTriangles": 1461,
+          "vertices": 2044,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 0",
+          "sourceTriangles": 129,
+          "vertices": 257,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 1",
+          "sourceTriangles": 122,
+          "vertices": 227,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 2",
+          "sourceTriangles": 4214,
+          "vertices": 7463,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 3",
+          "sourceTriangles": 4321,
+          "vertices": 7626,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 4",
+          "sourceTriangles": 3990,
+          "vertices": 6978,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 5",
+          "sourceTriangles": 4139,
+          "vertices": 7170,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "16 • Actual rounded garden shrub leaf clusters | Low source garden bush warm regional pigment 6",
+          "sourceTriangles": 4346,
+          "vertices": 7598,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 2",
+          "sourceTriangles": 281,
+          "vertices": 757,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 3",
+          "sourceTriangles": 420,
+          "vertices": 1072,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 4",
+          "sourceTriangles": 271,
+          "vertices": 731,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 5",
+          "sourceTriangles": 297,
+          "vertices": 793,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "18 • Actual green flower stems and leaves | Deciduous broadleaf 6",
+          "sourceTriangles": 138,
+          "vertices": 414,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual white flower corollas | white 0",
+          "sourceTriangles": 2340,
+          "vertices": 7020,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual white flower corollas | white 1",
+          "sourceTriangles": 2232,
+          "vertices": 6696,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual white flower corollas | white 2",
+          "sourceTriangles": 2064,
+          "vertices": 6192,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual rose flower corollas | rose 0",
+          "sourceTriangles": 1364,
+          "vertices": 4092,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual rose flower corollas | rose 1",
+          "sourceTriangles": 1376,
+          "vertices": 4128,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual rose flower corollas | rose 2",
+          "sourceTriangles": 1460,
+          "vertices": 4380,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual purple flower corollas | purple 0",
+          "sourceTriangles": 840,
+          "vertices": 1680,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual purple flower corollas | purple 1",
+          "sourceTriangles": 900,
+          "vertices": 1800,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual purple flower corollas | purple 2",
+          "sourceTriangles": 1140,
+          "vertices": 2280,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual yellow flower corollas | yellow 0",
+          "sourceTriangles": 2592,
+          "vertices": 7776,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "17 • Actual yellow flower corollas | yellow 1",
+          "sourceTriangles": 2756,
+          "vertices": 8268,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 0",
+          "sourceTriangles": 94,
+          "vertices": 191,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 1",
+          "sourceTriangles": 119,
+          "vertices": 237,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 2",
+          "sourceTriangles": 161,
+          "vertices": 316,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 3",
+          "sourceTriangles": 69,
+          "vertices": 150,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Deciduous broadleaf 4",
+          "sourceTriangles": 96,
+          "vertices": 201,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 0",
+          "sourceTriangles": 2757,
+          "vertices": 4555,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 1",
+          "sourceTriangles": 2824,
+          "vertices": 4778,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 2",
+          "sourceTriangles": 2764,
+          "vertices": 4687,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 3",
+          "sourceTriangles": 2907,
+          "vertices": 4895,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 4",
+          "sourceTriangles": 1008,
+          "vertices": 1785,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 5",
+          "sourceTriangles": 1024,
+          "vertices": 1790,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 6",
+          "sourceTriangles": 932,
+          "vertices": 1627,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 7",
+          "sourceTriangles": 1038,
+          "vertices": 1833,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Sunlit emerald canopy 8",
+          "sourceTriangles": 1087,
+          "vertices": 1852,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 0",
+          "sourceTriangles": 715,
+          "vertices": 1269,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 1",
+          "sourceTriangles": 1097,
+          "vertices": 1952,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 2",
+          "sourceTriangles": 1105,
+          "vertices": 1957,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 3",
+          "sourceTriangles": 1071,
+          "vertices": 1913,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 4",
+          "sourceTriangles": 1184,
+          "vertices": 2048,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "13 • Deciduous actual leaf volume clusters | Right woodland shade foliage 5",
+          "sourceTriangles": 595,
+          "vertices": 1060,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 1",
+          "sourceTriangles": 6060,
+          "instances": 1515,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 2",
+          "sourceTriangles": 6256,
+          "instances": 1564,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 3",
+          "sourceTriangles": 6268,
+          "instances": 1567,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 4",
+          "sourceTriangles": 2132,
+          "instances": 533,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14 • Evergreen physically layered needle sprays | Spruce foliage 5",
+          "sourceTriangles": 2060,
+          "instances": 515,
+          "maxSourceResidualMM": 0.0015946547091374274,
+          "actualMode": "exact source leaf TRS"
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Spruce foliage 2",
+          "sourceTriangles": 2272,
+          "vertices": 4787,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Spruce foliage 3",
+          "sourceTriangles": 2502,
+          "vertices": 5600,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Spruce foliage 4",
+          "sourceTriangles": 1996,
+          "vertices": 4025,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "14c • Layered serrated 3D spruce bough fronds, not camera car | Spruce foliage 5",
+          "sourceTriangles": 1644,
+          "vertices": 3828,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "FULL_DETAIL • Actual fine botanical twig scaffolds | Tree bark warm moss grey",
+          "sourceTriangles": 120,
+          "vertices": 355,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "FULL_DETAIL • Actual fine botanical twig scaffolds | Old damp moss-lit bark",
+          "sourceTriangles": 38,
+          "vertices": 112,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "FULL_DETAIL • Actual slender leaf petiole attachments | Tree bark warm moss grey",
+          "sourceTriangles": 266,
+          "vertices": 798,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        },
+        {
+          "name": "FULL_DETAIL • Actual slender leaf petiole attachments | Old damp moss-lit bark",
+          "sourceTriangles": 73,
+          "vertices": 219,
+          "actualMode": "indexed source triangles",
+          "contactExact": false
+        }
+      ]
+    }
+  ],
+  "contactAudit": [
+    {
+      "name": "19 • Actual continuous below-grade structural stone foundatio",
+      "sourceEvaluatedTriangles": 484,
+      "overviewRetainedTriangles": 484,
+      "nearRetainedTriangles": 484,
+      "mobileRetainedTriangles": 484,
+      "complete": true,
+      "positionEncoding": "source world float32 unquantized"
+    },
+    {
+      "name": "20 • Three solid stair risers and fitted top door landing",
+      "sourceEvaluatedTriangles": 396,
+      "overviewRetainedTriangles": 396,
+      "nearRetainedTriangles": 396,
+      "mobileRetainedTriangles": 396,
+      "complete": true,
+      "positionEncoding": "source world float32 unquantized"
+    },
+    {
+      "name": "06 • Actual vertical double oak door leaves",
+      "sourceEvaluatedTriangles": 940,
+      "overviewRetainedTriangles": 940,
+      "nearRetainedTriangles": 940,
+      "mobileRetainedTriangles": 940,
+      "complete": true,
+      "positionEncoding": "source world float32 unquantized"
+    },
+    {
+      "name": "08 • Garden ground and soil bed",
+      "sourceEvaluatedTriangles": 1932,
+      "overviewRetainedTriangles": 1932,
+      "nearRetainedTriangles": 1932,
+      "mobileRetainedTriangles": 1932,
+      "complete": true,
+      "positionEncoding": "source world float32 unquantized"
+    },
+    {
+      "name": "21 • Real irregular near-flush garden soil shoulders",
+      "sourceEvaluatedTriangles": 7440,
+      "overviewRetainedTriangles": 7440,
+      "nearRetainedTriangles": 7440,
+      "mobileRetainedTriangles": 7440,
+      "complete": true,
+      "positionEncoding": "source world float32 unquantized"
+    },
+    {
+      "name": "09 • Irregular field-stone slabs and steps, real polygon soli",
+      "sourceEvaluatedTriangles": 170260,
+      "overviewRetainedTriangles": 170260,
+      "nearRetainedTriangles": 170260,
+      "mobileRetainedTriangles": 170260,
+      "complete": true,
+      "positionEncoding": "source world float32 unquantized"
+    },
+    {
+      "name": "10 • Front entry crosswalk real paving",
+      "sourceEvaluatedTriangles": 5412,
+      "overviewRetainedTriangles": 5412,
+      "nearRetainedTriangles": 5412,
+      "mobileRetainedTriangles": 5412,
+      "complete": true,
+      "positionEncoding": "source world float32 unquantized"
+    }
+  ],
+  "flowerCorollaClosure": [
+    {
+      "name": "17 • Actual white flower corollas",
+      "sourceFullyModeledCorollas": 566,
+      "verticesPerCorolla": 31,
+      "trianglesPerCorolla": 28,
+      "visibleBefore": [
+        2819,
+        4025,
+        1112
+      ],
+      "completeAfter": [
+        10444,
+        11872,
+        6636
+      ],
+      "groupBoundsExact": true
+    },
+    {
+      "name": "17 • Actual rose flower corollas",
+      "sourceFullyModeledCorollas": 322,
+      "verticesPerCorolla": 31,
+      "trianglesPerCorolla": 28,
+      "visibleBefore": [
+        1838,
+        2747,
+        715
+      ],
+      "completeAfter": [
+        6832,
+        7560,
+        4200
+      ],
+      "groupBoundsExact": true
+    },
+    {
+      "name": "17 • Actual purple flower corollas",
+      "sourceFullyModeledCorollas": 71,
+      "verticesPerCorolla": 40,
+      "trianglesPerCorolla": 60,
+      "visibleBefore": [
+        1965,
+        2118,
+        1115
+      ],
+      "completeAfter": [
+        4080,
+        4200,
+        2880
+      ],
+      "groupBoundsExact": true
+    },
+    {
+      "name": "17 • Actual yellow flower corollas",
+      "sourceFullyModeledCorollas": 431,
+      "verticesPerCorolla": 31,
+      "trianglesPerCorolla": 28,
+      "visibleBefore": [
+        2484,
+        3668,
+        873
+      ],
+      "completeAfter": [
+        8456,
+        9604,
+        5348
+      ],
+      "groupBoundsExact": true
+    }
+  ],
+  "materialCount": 113,
+  "visibility": {
+    "sourceVertices": 4754808,
+    "sourceTriangles": 4600579,
+    "overviewVisibleTriangleUnion": 418093,
+    "nearVisibleTriangleUnion": 525996,
+    "mobileVisibleTriangleUnion": 171155,
+    "defaultMaskResolution": [
+      960,
+      480
+    ],
+    "views": [
+      {
+        "name": "source",
+        "sourcePixels": 717442,
+        "maskResolution": [
+          1280,
+          640
+        ],
+        "tier": 0,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "overview-left",
+        "sourcePixels": 404465,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 0,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "overview-right",
+        "sourcePixels": 402602,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 0,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "overview-forward",
+        "sourcePixels": 402576,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 0,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "overview-left-forward",
+        "sourcePixels": 403480,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 0,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "overview-right-forward",
+        "sourcePixels": 401863,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 0,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "homepage-left-up",
+        "sourcePixels": 403393,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 0,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "homepage-left-down",
+        "sourcePixels": 405298,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 0,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "homepage-right-up",
+        "sourcePixels": 401812,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 0,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "homepage-right-down",
+        "sourcePixels": 403711,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 0,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "near-22",
+        "sourcePixels": 399421,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 1,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "near-20",
+        "sourcePixels": 399426,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 1,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "near-17",
+        "sourcePixels": 429401,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 1,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "near-14",
+        "sourcePixels": 458476,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 1,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "near-left",
+        "sourcePixels": 407686,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 1,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "near-right",
+        "sourcePixels": 405663,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 1,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "near-left-close",
+        "sourcePixels": 452727,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 1,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "near-right-close",
+        "sourcePixels": 450704,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 1,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "portrait-390x844",
+        "sourcePixels": 449194,
+        "maskResolution": [
+          520,
+          1125
+        ],
+        "tier": 4,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "portrait-.50",
+        "sourcePixels": 411733,
+        "maskResolution": [
+          520,
+          1040
+        ],
+        "tier": 4,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "portrait-ipad",
+        "sourcePixels": 447878,
+        "maskResolution": [
+          640,
+          916
+        ],
+        "tier": 4,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "portrait-.80",
+        "sourcePixels": 263254,
+        "maskResolution": [
+          520,
+          650
+        ],
+        "tier": 4,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "portrait-1.05",
+        "sourcePixels": 207731,
+        "maskResolution": [
+          520,
+          495
+        ],
+        "tier": 4,
+        "lostPixels": 0,
+        "changedIDPixels": 0
+      },
+      {
+        "name": "overview-holdout",
+        "sourcePixels": 402786,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 2,
+        "lostPixels": 521,
+        "changedIDPixels": 7282
+      },
+      {
+        "name": "homepage-parallax-holdout",
+        "sourcePixels": 403672,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 2,
+        "lostPixels": 640,
+        "changedIDPixels": 7629
+      },
+      {
+        "name": "near-holdout",
+        "sourcePixels": 423350,
+        "maskResolution": [
+          960,
+          480
+        ],
+        "tier": 3,
+        "lostPixels": 484,
+        "changedIDPixels": 6338
+      },
+      {
+        "name": "portrait-holdout-.44",
+        "sourcePixels": 474586,
+        "maskResolution": [
+          520,
+          1182
+        ],
+        "tier": 5,
+        "lostPixels": 275,
+        "changedIDPixels": 11969
+      },
+      {
+        "name": "portrait-holdout-.69",
+        "sourcePixels": 299052,
+        "maskResolution": [
+          520,
+          754
+        ],
+        "tier": 5,
+        "lostPixels": 245,
+        "changedIDPixels": 10872
+      },
+      {
+        "name": "portrait-holdout-1.15",
+        "sourcePixels": 190345,
+        "maskResolution": [
+          520,
+          452
+        ],
+        "tier": 5,
+        "lostPixels": 6376,
+        "changedIDPixels": 18732
+      }
+    ]
+  },
+  "bakeDraft": "Material-space procedural tiles from source graph; direct area/sun and approximate source ambient, not full native diffuse irradiance/shadow bake",
+  "appearanceTexturesBytes": 17378614,
+  "materialFallbacks": [],
+  "skyNativeCubeSize": 768,
+  "skyActualWebPBytes": 1313784,
+  "homepageAssets": {
+    "overview": "overview.native-light.compressed.glb",
+    "mobileOverview": "mobile-overview.native-light.compressed.glb",
+    "mobileMaxAspect": 0.6
+  }
+}

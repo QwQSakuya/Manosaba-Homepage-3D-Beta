@@ -1,0 +1,2714 @@
+[
+  {
+    "id": 0,
+    "name": "Lead-glass coloured geometric source-derived ornamental panels",
+    "baseColor": [
+      0.18447498977184296,
+      0.18447498977184296,
+      0.18447498977184296,
+      1.0
+    ],
+    "roughness": 0.6700000166893005,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.8600000143051147,
+    "sourceTexture": true,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": "mat-000-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 1,
+    "name": "Portal niche dark aged neutral carved stone",
+    "baseColor": [
+      0.1119324266910553,
+      0.12213877588510513,
+      0.12213877588510513,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-001-color.png",
+    "normalFile": "mat-001-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 2,
+    "name": "Weathered carved grey saint",
+    "baseColor": [
+      0.05448027700185776,
+      0.06480326503515244,
+      0.04970656707882881,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-002-color.png",
+    "normalFile": "mat-002-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 3,
+    "name": "Sculpted limestone grey trim",
+    "baseColor": [
+      0.13286831974983215,
+      0.14126329123973846,
+      0.1441284716129303,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-003-color.png",
+    "normalFile": "mat-003-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 4,
+    "name": "Recessed moulding shadows",
+    "baseColor": [
+      0.08437620848417282,
+      0.09989872574806213,
+      0.08437620848417282,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-004-color.png",
+    "normalFile": "mat-004-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 5,
+    "name": "Weathered raised limestone edges",
+    "baseColor": [
+      0.15896083414554596,
+      0.18447498977184296,
+      0.2015562504529953,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-005-color.png",
+    "normalFile": "mat-005-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 6,
+    "name": "Dark lime mortar recess",
+    "baseColor": [
+      0.05780543014407158,
+      0.0666259378194809,
+      0.052860647439956665,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-006-color.png",
+    "normalFile": "mat-006-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 7,
+    "name": "Ashlar aged grey-green limestone 00",
+    "baseColor": [
+      0.13286831974983215,
+      0.1441284716129303,
+      0.11953842639923096,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-007-color.png",
+    "normalFile": "mat-007-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 8,
+    "name": "Ashlar aged grey-green limestone 01",
+    "baseColor": [
+      0.14702726900577545,
+      0.14702726900577545,
+      0.11697066575288773,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-008-color.png",
+    "normalFile": "mat-008-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 9,
+    "name": "Ashlar aged grey-green limestone 02",
+    "baseColor": [
+      0.12213877588510513,
+      0.13563333451747894,
+      0.11697066575288773,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-009-color.png",
+    "normalFile": "mat-009-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 10,
+    "name": "Ashlar aged grey-green limestone 03",
+    "baseColor": [
+      0.15592646598815918,
+      0.17464740574359894,
+      0.13563333451747894,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-010-color.png",
+    "normalFile": "mat-010-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 11,
+    "name": "Ashlar aged grey-green limestone 04",
+    "baseColor": [
+      0.1384316086769104,
+      0.14126329123973846,
+      0.1119324266910553,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-011-color.png",
+    "normalFile": "mat-011-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 12,
+    "name": "Ashlar aged grey-green limestone 05",
+    "baseColor": [
+      0.13013647496700287,
+      0.14126329123973846,
+      0.12477181851863861,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-012-color.png",
+    "normalFile": "mat-012-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 13,
+    "name": "Perimeter rough large blue-green ashlar 0",
+    "baseColor": [
+      0.05448027700185776,
+      0.06847816705703735,
+      0.07036009430885315,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-013-color.png",
+    "normalFile": "mat-013-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 14,
+    "name": "Perimeter rough large blue-green ashlar 1",
+    "baseColor": [
+      0.05780543014407158,
+      0.07036009430885315,
+      0.08437620848417282,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-014-color.png",
+    "normalFile": "mat-014-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 15,
+    "name": "Perimeter rough large blue-green ashlar 2",
+    "baseColor": [
+      0.06480326503515244,
+      0.07036009430885315,
+      0.06301001459360123,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-015-color.png",
+    "normalFile": "mat-015-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 16,
+    "name": "Perimeter rough large blue-green ashlar 3",
+    "baseColor": [
+      0.061246052384376526,
+      0.08650045841932297,
+      0.06847816705703735,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-016-color.png",
+    "normalFile": "mat-016-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 17,
+    "name": "Perimeter rough large blue-green ashlar 4",
+    "baseColor": [
+      0.05126945674419403,
+      0.0666259378194809,
+      0.07227185368537903,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-017-color.png",
+    "normalFile": "mat-017-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 18,
+    "name": "Portal niche pale weathered raised ornament",
+    "baseColor": [
+      0.12743768095970154,
+      0.15292614698410034,
+      0.15292614698410034,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-018-color.png",
+    "normalFile": "mat-018-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 19,
+    "name": "Slates weathered burgundy 0",
+    "baseColor": [
+      0.05612849071621895,
+      0.05126945674419403,
+      0.052860647439956665,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-019-color.png",
+    "normalFile": "mat-019-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 20,
+    "name": "Slates weathered burgundy 1",
+    "baseColor": [
+      0.0666259378194809,
+      0.052860647439956665,
+      0.052860647439956665,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-020-color.png",
+    "normalFile": "mat-020-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 21,
+    "name": "Slates weathered burgundy 2",
+    "baseColor": [
+      0.08437620848417282,
+      0.06301001459360123,
+      0.052860647439956665,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-021-color.png",
+    "normalFile": "mat-021-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 22,
+    "name": "Slates weathered burgundy 3",
+    "baseColor": [
+      0.06480326503515244,
+      0.0666259378194809,
+      0.07036009430885315,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-022-color.png",
+    "normalFile": "mat-022-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 23,
+    "name": "Tower blue-grey slate 0",
+    "baseColor": [
+      0.13013647496700287,
+      0.16202937066555023,
+      0.20507873594760895,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-023-color.png",
+    "normalFile": "mat-023-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 24,
+    "name": "Tower blue-grey slate 1",
+    "baseColor": [
+      0.10702310502529144,
+      0.13286831974983215,
+      0.177888423204422,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-024-color.png",
+    "normalFile": "mat-024-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 25,
+    "name": "Central tower charcoal blue-mauve weathered slate",
+    "baseColor": [
+      0.07618538290262222,
+      0.09084171056747437,
+      0.11953842639923096,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-025-color.png",
+    "normalFile": "mat-025-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 26,
+    "name": "Oxidized forged iron",
+    "baseColor": [
+      0.07036009430885315,
+      0.0802198201417923,
+      0.07227185368537903,
+      1.0
+    ],
+    "roughness": 0.699999988079071,
+    "metallic": 0.44999998807907104,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-026-color.png",
+    "normalFile": "mat-026-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 27,
+    "name": "Aged oak plank 0",
+    "baseColor": [
+      0.07227185368537903,
+      0.03433980792760849,
+      0.022173885256052017,
+      1.0
+    ],
+    "roughness": 0.8199999928474426,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-027-color.png",
+    "normalFile": "mat-027-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 28,
+    "name": "Aged oak plank 1",
+    "baseColor": [
+      0.08650045841932297,
+      0.0423114113509655,
+      0.026241222396492958,
+      1.0
+    ],
+    "roughness": 0.8199999928474426,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-028-color.png",
+    "normalFile": "mat-028-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 29,
+    "name": "Aged oak plank 2",
+    "baseColor": [
+      0.061246052384376526,
+      0.03189603239297867,
+      0.021219009533524513,
+      1.0
+    ],
+    "roughness": 0.8199999928474426,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-029-color.png",
+    "normalFile": "mat-029-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 30,
+    "name": "Aged oak plank 3",
+    "baseColor": [
+      0.09305896610021591,
+      0.045186202973127365,
+      0.02955683507025242,
+      1.0
+    ],
+    "roughness": 0.8199999928474426,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-030-color.png",
+    "normalFile": "mat-030-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 31,
+    "name": "Deep arch recess",
+    "baseColor": [
+      0.005605391692370176,
+      0.007499032188206911,
+      0.006995410192757845,
+      1.0
+    ],
+    "roughness": 0.949999988079071,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": null,
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 32,
+    "name": "Deep shadowed actual stone alcove ashlar",
+    "baseColor": [
+      0.023153366521000862,
+      0.03189603239297867,
+      0.024157632142305374,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-032-color.png",
+    "normalFile": "mat-032-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 33,
+    "name": "Uneven moss and lawn ground",
+    "baseColor": [
+      0.07818742096424103,
+      0.18116424977779388,
+      0.040915198624134064,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-033-color.png",
+    "normalFile": "mat-033-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 34,
+    "name": "Actual dark irregular flagstone mortar joints",
+    "baseColor": [
+      0.017641954123973846,
+      0.026241222396492958,
+      0.020288562402129173,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-034-color.png",
+    "normalFile": "mat-034-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 35,
+    "name": "Path irregular grey field stone 0",
+    "baseColor": [
+      0.18116424977779388,
+      0.19120168685913086,
+      0.177888423204422,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-035-color.png",
+    "normalFile": "mat-035-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 36,
+    "name": "Path irregular grey field stone 1",
+    "baseColor": [
+      0.12213877588510513,
+      0.13286831974983215,
+      0.12213877588510513,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-036-color.png",
+    "normalFile": "mat-036-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 37,
+    "name": "Path irregular grey field stone 2",
+    "baseColor": [
+      0.2581828534603119,
+      0.2622506618499756,
+      0.23839756846427917,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-037-color.png",
+    "normalFile": "mat-037-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 38,
+    "name": "Path irregular grey field stone 3",
+    "baseColor": [
+      0.16202937066555023,
+      0.17464740574359894,
+      0.15592646598815918,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-038-color.png",
+    "normalFile": "mat-038-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 39,
+    "name": "Path irregular grey field stone 4",
+    "baseColor": [
+      0.11443537473678589,
+      0.13013647496700287,
+      0.11443537473678589,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-039-color.png",
+    "normalFile": "mat-039-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 40,
+    "name": "Actual pale worn fieldstone arrises",
+    "baseColor": [
+      0.2345505803823471,
+      0.2541520893573761,
+      0.22696587443351746,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-040-color.png",
+    "normalFile": "mat-040-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 41,
+    "name": "Meadow blade 0",
+    "baseColor": [
+      0.03560131415724754,
+      0.1119324266910553,
+      0.03310476616024971,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      0.03560131415724754,
+      0.1119324266910553,
+      0.03310476616024971
+    ],
+    "emissiveStrength": 0.012000000104308128,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-041-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 42,
+    "name": "Meadow blade 1",
+    "baseColor": [
+      0.07036009430885315,
+      0.16513219475746155,
+      0.039546236395835876,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      0.07036009430885315,
+      0.16513219475746155,
+      0.039546236395835876
+    ],
+    "emissiveStrength": 0.012000000104308128,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-042-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 43,
+    "name": "Meadow blade 2",
+    "baseColor": [
+      0.10702310502529144,
+      0.23839756846427917,
+      0.052860647439956665,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      0.10702310502529144,
+      0.23839756846427917,
+      0.052860647439956665
+    ],
+    "emissiveStrength": 0.012000000104308128,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-043-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 44,
+    "name": "Meadow blade 3",
+    "baseColor": [
+      0.16826939582824707,
+      0.30946892499923706,
+      0.07227185368537903,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      0.16826939582824707,
+      0.30946892499923706,
+      0.07227185368537903
+    ],
+    "emissiveStrength": 0.012000000104308128,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-044-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 45,
+    "name": "Meadow blade 4",
+    "baseColor": [
+      0.22322796285152435,
+      0.37123769521713257,
+      0.09305896610021591,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      0.22322796285152435,
+      0.37123769521713257,
+      0.09305896610021591
+    ],
+    "emissiveStrength": 0.012000000104308128,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-045-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 46,
+    "name": "Meadow blade 5",
+    "baseColor": [
+      0.08650045841932297,
+      0.2015562504529953,
+      0.04666508734226227,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      0.08650045841932297,
+      0.2015562504529953,
+      0.04666508734226227
+    ],
+    "emissiveStrength": 0.012000000104308128,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-046-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 47,
+    "name": "Meadow blade 6",
+    "baseColor": [
+      0.04666508734226227,
+      0.1441284716129303,
+      0.03688944876194,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      0.04666508734226227,
+      0.1441284716129303,
+      0.03688944876194
+    ],
+    "emissiveStrength": 0.012000000104308128,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-047-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 48,
+    "name": "Meadow blade 7",
+    "baseColor": [
+      0.18447498977184296,
+      0.3277781009674072,
+      0.0802198201417923,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      0.18447498977184296,
+      0.3277781009674072,
+      0.0802198201417923
+    ],
+    "emissiveStrength": 0.012000000104308128,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-048-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 49,
+    "name": "Tree bark warm moss grey",
+    "baseColor": [
+      0.07421357184648514,
+      0.09084171056747437,
+      0.05126945674419403,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-049-color.png",
+    "normalFile": "mat-049-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 50,
+    "name": "Old damp moss-lit bark",
+    "baseColor": [
+      0.08650045841932297,
+      0.09989872574806213,
+      0.05780543014407158,
+      1.0
+    ],
+    "roughness": 0.8399999737739563,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": false,
+    "colorFile": "mat-050-color.png",
+    "normalFile": "mat-050-normal.png",
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 51,
+    "name": "Ivy leaf 0",
+    "baseColor": [
+      0.011612244881689548,
+      0.040915198624134064,
+      0.01599629409611225,
+      1.0
+    ],
+    "roughness": 0.9200000166893005,
+    "metallic": 0.0,
+    "emissive": [
+      0.011612244881689548,
+      0.040915198624134064,
+      0.01599629409611225
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-051-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 52,
+    "name": "Ivy leaf 1",
+    "baseColor": [
+      0.016807375475764275,
+      0.07036009430885315,
+      0.023153366521000862,
+      1.0
+    ],
+    "roughness": 0.9200000166893005,
+    "metallic": 0.0,
+    "emissive": [
+      0.016807375475764275,
+      0.07036009430885315,
+      0.023153366521000862
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-052-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 53,
+    "name": "Ivy leaf 2",
+    "baseColor": [
+      0.03560131415724754,
+      0.12477181851863861,
+      0.039546236395835876,
+      1.0
+    ],
+    "roughness": 0.9200000166893005,
+    "metallic": 0.0,
+    "emissive": [
+      0.03560131415724754,
+      0.12477181851863861,
+      0.039546236395835876
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-053-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 54,
+    "name": "Ivy leaf 3",
+    "baseColor": [
+      0.05612849071621895,
+      0.14995978772640228,
+      0.03560131415724754,
+      1.0
+    ],
+    "roughness": 0.9200000166893005,
+    "metallic": 0.0,
+    "emissive": [
+      0.05612849071621895,
+      0.14995978772640228,
+      0.03560131415724754
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-054-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 55,
+    "name": "Ivy leaf 4",
+    "baseColor": [
+      0.016807375475764275,
+      0.04970656707882881,
+      0.022173885256052017,
+      1.0
+    ],
+    "roughness": 0.9200000166893005,
+    "metallic": 0.0,
+    "emissive": [
+      0.016807375475764275,
+      0.04970656707882881,
+      0.022173885256052017
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-055-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 56,
+    "name": "Ivy leaf 5",
+    "baseColor": [
+      0.05612849071621895,
+      0.15592646598815918,
+      0.05448027700185776,
+      1.0
+    ],
+    "roughness": 0.9200000166893005,
+    "metallic": 0.0,
+    "emissive": [
+      0.05612849071621895,
+      0.15592646598815918,
+      0.05448027700185776
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-056-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 57,
+    "name": "Low source garden bush warm regional pigment 0",
+    "baseColor": [
+      0.017641954123973846,
+      0.06301001459360123,
+      0.028426039963960648,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.017641954123973846,
+      0.06301001459360123,
+      0.028426039963960648
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-057-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 58,
+    "name": "Low source garden bush warm regional pigment 1",
+    "baseColor": [
+      0.03071344457566738,
+      0.10461648553609848,
+      0.040915198624134064,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.03071344457566738,
+      0.10461648553609848,
+      0.040915198624134064
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-058-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 59,
+    "name": "Low source garden bush warm regional pigment 2",
+    "baseColor": [
+      0.04970656707882881,
+      0.17464740574359894,
+      0.05780543014407158,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.04970656707882881,
+      0.17464740574359894,
+      0.05780543014407158
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-059-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 60,
+    "name": "Low source garden bush warm regional pigment 3",
+    "baseColor": [
+      0.07036009430885315,
+      0.2746773064136505,
+      0.09084171056747437,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.07036009430885315,
+      0.2746773064136505,
+      0.09084171056747437
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-060-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 61,
+    "name": "Low source garden bush warm regional pigment 4",
+    "baseColor": [
+      0.11697066575288773,
+      0.3915724754333496,
+      0.1384316086769104,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.11697066575288773,
+      0.3915724754333496,
+      0.1384316086769104
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-061-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 62,
+    "name": "Low source garden bush warm regional pigment 5",
+    "baseColor": [
+      0.23074005544185638,
+      0.5088813304901123,
+      0.23074005544185638,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.23074005544185638,
+      0.5088813304901123,
+      0.23074005544185638
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-062-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 63,
+    "name": "Low source garden bush warm regional pigment 6",
+    "baseColor": [
+      0.04373503103852272,
+      0.17144110798835754,
+      0.061246052384376526,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.04373503103852272,
+      0.17144110798835754,
+      0.061246052384376526
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-063-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 64,
+    "name": "Foreground hedge physical deep leaf pigment 00",
+    "baseColor": [
+      0.017641954123973846,
+      0.06301001459360123,
+      0.028426039963960648,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.017641954123973846,
+      0.06301001459360123,
+      0.028426039963960648
+    ],
+    "emissiveStrength": 0.032999999821186066,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-064-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 65,
+    "name": "Foreground hedge physical deep leaf pigment 01",
+    "baseColor": [
+      0.03071344457566738,
+      0.10461648553609848,
+      0.040915198624134064,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.03071344457566738,
+      0.10461648553609848,
+      0.040915198624134064
+    ],
+    "emissiveStrength": 0.032999999821186066,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-065-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 66,
+    "name": "Foreground hedge physical deep leaf pigment 02",
+    "baseColor": [
+      0.04970656707882881,
+      0.17464740574359894,
+      0.05780543014407158,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.04970656707882881,
+      0.17464740574359894,
+      0.05780543014407158
+    ],
+    "emissiveStrength": 0.032999999821186066,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-066-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 67,
+    "name": "Foreground hedge physical deep leaf pigment 03",
+    "baseColor": [
+      0.07036009430885315,
+      0.2746773064136505,
+      0.09084171056747437,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.07036009430885315,
+      0.2746773064136505,
+      0.09084171056747437
+    ],
+    "emissiveStrength": 0.032999999821186066,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-067-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 68,
+    "name": "Deciduous broadleaf 2",
+    "baseColor": [
+      0.04970656707882881,
+      0.17464740574359894,
+      0.05780543014407158,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.04970656707882881,
+      0.17464740574359894,
+      0.05780543014407158
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-068-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 69,
+    "name": "Deciduous broadleaf 3",
+    "baseColor": [
+      0.07036009430885315,
+      0.2746773064136505,
+      0.09084171056747437,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.07036009430885315,
+      0.2746773064136505,
+      0.09084171056747437
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-069-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 70,
+    "name": "Deciduous broadleaf 4",
+    "baseColor": [
+      0.11697066575288773,
+      0.3915724754333496,
+      0.1384316086769104,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.11697066575288773,
+      0.3915724754333496,
+      0.1384316086769104
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-070-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 71,
+    "name": "Deciduous broadleaf 5",
+    "baseColor": [
+      0.23074005544185638,
+      0.5088813304901123,
+      0.23074005544185638,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.23074005544185638,
+      0.5088813304901123,
+      0.23074005544185638
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-071-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 72,
+    "name": "Deciduous broadleaf 6",
+    "baseColor": [
+      0.04373503103852272,
+      0.17144110798835754,
+      0.061246052384376526,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.04373503103852272,
+      0.17144110798835754,
+      0.061246052384376526
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-072-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 73,
+    "name": "white 0",
+    "baseColor": [
+      0.7230551242828369,
+      0.7011018991470337,
+      0.6038273572921753,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": null,
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 74,
+    "name": "white 1",
+    "baseColor": [
+      0.8879231214523315,
+      0.8468732237815857,
+      0.715693473815918,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": null,
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 75,
+    "name": "white 2",
+    "baseColor": [
+      0.533276379108429,
+      0.5394794940948486,
+      0.4910208582878113,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": null,
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 76,
+    "name": "rose 0",
+    "baseColor": [
+      0.3915724754333496,
+      0.10224173218011856,
+      0.22322796285152435,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": null,
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 77,
+    "name": "rose 1",
+    "baseColor": [
+      0.577580451965332,
+      0.2158605009317398,
+      0.37123769521713257,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": null,
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 78,
+    "name": "rose 2",
+    "baseColor": [
+      0.7454041838645935,
+      0.3915724754333496,
+      0.5647115111351013,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": null,
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 79,
+    "name": "purple 0",
+    "baseColor": [
+      0.17144110798835754,
+      0.08228270709514618,
+      0.2746773064136505,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": null,
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 80,
+    "name": "purple 1",
+    "baseColor": [
+      0.30054378509521484,
+      0.14126329123973846,
+      0.4564110338687897,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": null,
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 81,
+    "name": "purple 2",
+    "baseColor": [
+      0.4507857859134674,
+      0.2746773064136505,
+      0.5647115111351013,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": null,
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 82,
+    "name": "yellow 0",
+    "baseColor": [
+      0.5647115111351013,
+      0.47353148460388184,
+      0.1384316086769104,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": null,
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 83,
+    "name": "yellow 1",
+    "baseColor": [
+      0.7912979125976562,
+      0.6938717365264893,
+      0.23839756846427917,
+      1.0
+    ],
+    "roughness": 0.8700000047683716,
+    "metallic": 0.0,
+    "emissive": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissiveStrength": 0.0,
+    "sourceTexture": false,
+    "procedural": false,
+    "translucentSource": false,
+    "colorFile": null,
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 84,
+    "name": "Deciduous broadleaf 0",
+    "baseColor": [
+      0.017641954123973846,
+      0.06301001459360123,
+      0.028426039963960648,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.017641954123973846,
+      0.06301001459360123,
+      0.028426039963960648
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-084-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 85,
+    "name": "Deciduous broadleaf 1",
+    "baseColor": [
+      0.03071344457566738,
+      0.10461648553609848,
+      0.040915198624134064,
+      1.0
+    ],
+    "roughness": 0.8799999952316284,
+    "metallic": 0.0,
+    "emissive": [
+      0.03071344457566738,
+      0.10461648553609848,
+      0.040915198624134064
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-085-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 86,
+    "name": "Sunlit emerald canopy 0",
+    "baseColor": [
+      0.02955683507025242,
+      0.109461709856987,
+      0.05448027700185776,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.02955683507025242,
+      0.109461709856987,
+      0.05448027700185776
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-086-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 87,
+    "name": "Sunlit emerald canopy 1",
+    "baseColor": [
+      0.04373503103852272,
+      0.16826939582824707,
+      0.06847816705703735,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.04373503103852272,
+      0.16826939582824707,
+      0.06847816705703735
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-087-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 88,
+    "name": "Sunlit emerald canopy 2",
+    "baseColor": [
+      0.08650045841932297,
+      0.2622506618499756,
+      0.09530746936798096,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.08650045841932297,
+      0.2622506618499756,
+      0.09530746936798096
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-088-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 89,
+    "name": "Sunlit emerald canopy 3",
+    "baseColor": [
+      0.12477181851863861,
+      0.3762621283531189,
+      0.11953842639923096,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.12477181851863861,
+      0.3762621283531189,
+      0.11953842639923096
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-089-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 90,
+    "name": "Sunlit emerald canopy 4",
+    "baseColor": [
+      0.18116424977779388,
+      0.4677838087081909,
+      0.14702726900577545,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.18116424977779388,
+      0.4677838087081909,
+      0.14702726900577545
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-090-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 91,
+    "name": "Sunlit emerald canopy 5",
+    "baseColor": [
+      0.22696587443351746,
+      0.5149176716804504,
+      0.19120168685913086,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.22696587443351746,
+      0.5149176716804504,
+      0.19120168685913086
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-091-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 92,
+    "name": "Sunlit emerald canopy 6",
+    "baseColor": [
+      0.2961382567882538,
+      0.5711248517036438,
+      0.22696587443351746,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.2961382567882538,
+      0.5711248517036438,
+      0.22696587443351746
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-092-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 93,
+    "name": "Sunlit emerald canopy 7",
+    "baseColor": [
+      0.2158605009317398,
+      0.4969329833984375,
+      0.16826939582824707,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.2158605009317398,
+      0.4969329833984375,
+      0.16826939582824707
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-093-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 94,
+    "name": "Sunlit emerald canopy 8",
+    "baseColor": [
+      0.14995978772640228,
+      0.40724021196365356,
+      0.13563333451747894,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.14995978772640228,
+      0.40724021196365356,
+      0.13563333451747894
+    ],
+    "emissiveStrength": 0.054999999701976776,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-094-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 95,
+    "name": "Right woodland shade foliage 0",
+    "baseColor": [
+      0.01599629409611225,
+      0.05612849071621895,
+      0.023153366521000862,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.01599629409611225,
+      0.05612849071621895,
+      0.023153366521000862
+    ],
+    "emissiveStrength": 0.03400000184774399,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-095-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 96,
+    "name": "Right woodland shade foliage 1",
+    "baseColor": [
+      0.03071344457566738,
+      0.08865558356046677,
+      0.03433980792760849,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.03071344457566738,
+      0.08865558356046677,
+      0.03433980792760849
+    ],
+    "emissiveStrength": 0.03400000184774399,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-096-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 97,
+    "name": "Right woodland shade foliage 2",
+    "baseColor": [
+      0.04373503103852272,
+      0.12213877588510513,
+      0.045186202973127365,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.04373503103852272,
+      0.12213877588510513,
+      0.045186202973127365
+    ],
+    "emissiveStrength": 0.03400000184774399,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-097-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 98,
+    "name": "Right woodland shade foliage 3",
+    "baseColor": [
+      0.05448027700185776,
+      0.15896083414554596,
+      0.05126945674419403,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.05448027700185776,
+      0.15896083414554596,
+      0.05126945674419403
+    ],
+    "emissiveStrength": 0.03400000184774399,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-098-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 99,
+    "name": "Right woodland shade foliage 4",
+    "baseColor": [
+      0.07618538290262222,
+      0.18782077729701996,
+      0.05951123684644699,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.07618538290262222,
+      0.18782077729701996,
+      0.05951123684644699
+    ],
+    "emissiveStrength": 0.03400000184774399,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-099-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 100,
+    "name": "Right woodland shade foliage 5",
+    "baseColor": [
+      0.09305896610021591,
+      0.22696587443351746,
+      0.05612849071621895,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.09305896610021591,
+      0.22696587443351746,
+      0.05612849071621895
+    ],
+    "emissiveStrength": 0.03400000184774399,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-100-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 101,
+    "name": "Right woodland shade foliage 6",
+    "baseColor": [
+      0.03433980792760849,
+      0.10224173218011856,
+      0.03560131415724754,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.03433980792760849,
+      0.10224173218011856,
+      0.03560131415724754
+    ],
+    "emissiveStrength": 0.03400000184774399,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-101-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 102,
+    "name": "Spruce foliage 1",
+    "baseColor": [
+      0.045186202973127365,
+      0.12743768095970154,
+      0.07036009430885315,
+      1.0
+    ],
+    "roughness": 0.9300000071525574,
+    "metallic": 0.0,
+    "emissive": [
+      0.045186202973127365,
+      0.12743768095970154,
+      0.07036009430885315
+    ],
+    "emissiveStrength": 0.06499999761581421,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-102-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 103,
+    "name": "Spruce foliage 2",
+    "baseColor": [
+      0.07421357184648514,
+      0.19120168685913086,
+      0.109461709856987,
+      1.0
+    ],
+    "roughness": 0.9300000071525574,
+    "metallic": 0.0,
+    "emissive": [
+      0.07421357184648514,
+      0.19120168685913086,
+      0.109461709856987
+    ],
+    "emissiveStrength": 0.06499999761581421,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-103-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 104,
+    "name": "Spruce foliage 3",
+    "baseColor": [
+      0.09989872574806213,
+      0.3049873113632202,
+      0.17144110798835754,
+      1.0
+    ],
+    "roughness": 0.9300000071525574,
+    "metallic": 0.0,
+    "emissive": [
+      0.09989872574806213,
+      0.3049873113632202,
+      0.17144110798835754
+    ],
+    "emissiveStrength": 0.06499999761581421,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-104-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 105,
+    "name": "Spruce foliage 4",
+    "baseColor": [
+      0.15292614698410034,
+      0.37123769521713257,
+      0.22322796285152435,
+      1.0
+    ],
+    "roughness": 0.9300000071525574,
+    "metallic": 0.0,
+    "emissive": [
+      0.15292614698410034,
+      0.37123769521713257,
+      0.22322796285152435
+    ],
+    "emissiveStrength": 0.06499999761581421,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-105-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 106,
+    "name": "Spruce foliage 5",
+    "baseColor": [
+      0.22322796285152435,
+      0.4564110338687897,
+      0.30946892499923706,
+      1.0
+    ],
+    "roughness": 0.9300000071525574,
+    "metallic": 0.0,
+    "emissive": [
+      0.22322796285152435,
+      0.4564110338687897,
+      0.30946892499923706
+    ],
+    "emissiveStrength": 0.06499999761581421,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-106-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 107,
+    "name": "Old foreground pine dark olive frond 0",
+    "baseColor": [
+      0.022173885256052017,
+      0.06301001459360123,
+      0.0382043719291687,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.022173885256052017,
+      0.06301001459360123,
+      0.0382043719291687
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-107-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 108,
+    "name": "Old foreground pine dark olive frond 1",
+    "baseColor": [
+      0.03688944876194,
+      0.10702310502529144,
+      0.05448027700185776,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.03688944876194,
+      0.10702310502529144,
+      0.05448027700185776
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-108-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 109,
+    "name": "Old foreground pine dark olive frond 2",
+    "baseColor": [
+      0.06480326503515244,
+      0.16202937066555023,
+      0.07421357184648514,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.06480326503515244,
+      0.16202937066555023,
+      0.07421357184648514
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-109-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 110,
+    "name": "Old foreground pine dark olive frond 3",
+    "baseColor": [
+      0.08437620848417282,
+      0.20863686501979828,
+      0.09305896610021591,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.08437620848417282,
+      0.20863686501979828,
+      0.09305896610021591
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-110-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 111,
+    "name": "Old foreground pine dark olive frond 4",
+    "baseColor": [
+      0.12213877588510513,
+      0.26635560393333435,
+      0.12213877588510513,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.12213877588510513,
+      0.26635560393333435,
+      0.12213877588510513
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-111-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  },
+  {
+    "id": 112,
+    "name": "Old foreground pine dark olive frond 5",
+    "baseColor": [
+      0.18447498977184296,
+      0.32314321398735046,
+      0.16826939582824707,
+      1.0
+    ],
+    "roughness": 0.9900000095367432,
+    "metallic": 0.0,
+    "emissive": [
+      0.18447498977184296,
+      0.32314321398735046,
+      0.16826939582824707
+    ],
+    "emissiveStrength": 0.08500000089406967,
+    "sourceTexture": false,
+    "procedural": true,
+    "translucentSource": true,
+    "colorFile": "mat-112-color.png",
+    "normalFile": null,
+    "bakePhysicalTileM": 2.0
+  }
+]

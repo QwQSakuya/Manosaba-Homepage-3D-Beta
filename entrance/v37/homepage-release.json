@@ -1,0 +1,13 @@
+{
+  "release": "v37",
+  "overview": {
+    "file": "overview.native-light.compressed.glb",
+    "sha256": "9c694a7b4c889b3163c0ea17cc6646a3660d86c5bc0649a717d869f49cf1b389",
+    "bytes": 27506772
+  },
+  "mobileOverview": {
+    "file": "mobile-overview.native-light.compressed.glb",
+    "sha256": "083d105fdf3afd60d58b1c1c77dbfa2a5c9755bfb14c5fcd0503096bd18594a1",
+    "bytes": 16515848
+  }
+}
